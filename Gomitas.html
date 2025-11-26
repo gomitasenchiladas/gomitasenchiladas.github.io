@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔥 Gomitas Enchiladas</title>
+    <style>
+        /* --- ESTILOS GENERALES --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #FFF8E1; /* Fondo crema */
+            color: #333;
+        }
+
+        /* Encabezado */
+        header {
+            background: linear-gradient(135deg, #D32F2F, #FF5722);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+            text-shadow: 2px 2px 0px rgba(0,0,0,0.2);
+        }
+
+        .container {
+            width: 95%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 0;
+        }
+
+        h2.titulo {
+            text-align: center;
+            color: #BF360C;
+            font-size: 2.2em;
+            margin: 50px 0 30px 0;
+            text-transform: uppercase;
+            border-bottom: 3px solid #FFAB91;
+            display: inline-block;
+            padding-bottom: 5px;
+            /* Truco para centrar el borde */
+            position: relative;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* --- ESTILO PARA LA LISTA DE SABORES (MINI TARJETAS) --- */
+        .grid-sabores {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 15px;
+            padding: 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .sabor-item {
+            border: 1px solid #FFCCBC;
+            border-radius: 10px;
+            padding: 10px;
+            text-align: center;
+            transition: transform 0.2s;
+            background-color: #FFEBEE;
+        }
+
+        .sabor-item:hover {
+            transform: scale(1.05);
+            background-color: #FFCDD2;
+        }
+
+        .sabor-item img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 50%;
+            background-color: #eee; /* Color de fondo si no carga */
+            margin-bottom: 10px;
+        }
+
+        .sabor-item span {
+            display: block;
+            font-weight: bold;
+            color: #C62828;
+            font-size: 0.9em;
+        }
+
+        /* --- ESTILO PARA PRESENTACIONES Y FAVORITOS (TARJETAS GRANDES) --- */
+        .grid-productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            border: 1px solid #eee;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            background-color: #FFCCBC; /* Fondo naranja pálido por si tarda en cargar */
+        }
+
+        .card-body {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #E65100;
+            margin: 0 0 10px 0;
+        }
+
+        .precio {
+            display: block;
+            font-size: 1.5em;
+            color: #D32F2F;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .btn {
+            background-color: #FF6F00;
+            color: white;
+            padding: 10px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background-color: #E65100;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌶️ GOMITAS ENCHILADAS</h1>
+        <p>El sabor que pica rico</p>
+    </header>
+
+    <div class="container">
+
+        <h2 class="titulo">Nuestros Sabores</h2>
+        <p style="text-align: center; margin-bottom: 20px;">Elige tus favoritos para armar tu mix.</p>
+        
+        <div class="grid-sabores">
+            <div class="sabor-item">
+                <img src="https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?w=200" alt="Panditas">
+                <span>PANDITAS</span>
+            </div>
+            <div class="sabor-item">
+                <img src="https://images.unsplash.com/photo-1499195333224-3ce974eecb47?w=200" alt="Lombrices">
+                <span>LOMBRICES</span>
+            </div>
+            <div class="sabor-item">
+                <img src="https://images.unsplash.com/photo-1575224300306-1b8da36134ec?w=200" alt="Neon">
+                <span>LOMBRIZ NEÓN</span>
+            </div>
+            <div class="sabor-item">
+                <img src="https://images.unsplash.com/photo-1621996659490-327595d07232?w=200" alt="Mango">
+                <span>LOMBRIZ MANGO</span>
+            </div>
+            <div class="sabor-item">
+                <img src="https://images.unsplash.com/photo-1599409737179-b2be73776d2f?w=200" alt="Manzana">
+                <span>AROS MANZANA</span>
+            </div>
+            <div class="sabor-item">
+                <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?w=200" alt="Durazno">
+                <span>AROS DURAZNO</span>
+            </div>
+            <div class="sabor-item">
+                <img src="https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?w=200" alt="Sandia">
+                <span>AROS SANDÍA</span>
+            </div>
+            <div class="sabor-item">
+                <img src="https://images.unsplash.com/photo-1514945705878-e24109589020?w=200" alt="Tiburones">
+                <span>TIBURONES</span>
+            </div>
+            <div class="sabor-item">
+                <img src="https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?w=200" alt="Pinguinos">
+                <span>PINGÜINOS</span>
+            </div>
+            <div class="sabor-item">
+                <img src="https://images.unsplash.com/photo-1600359756098-8bc52195bbf4?w=200" alt="Corazones">
+                <span>CORAZONES</span>
+            </div>
+            <div class="sabor-item">
+                <img src="https://images.unsplash.com/photo-1575224300306-1b8da36134ec?w=200" alt="Dientitos">
+                <span>DIENTITOS</span>
+            </div>
+             <div class="sabor-item">
+                <img src="https://images.unsplash.com/photo-1621996659490-327595d07232?w=200" alt="Manguitos">
+                <span>MANGUITOS</span>
+            </div>
+             <div class="sabor-item">
+                <img src="https://images.unsplash.com/photo-1599409737179-b2be73776d2f?w=200" alt="Picafresas">
+                <span>PICAFRESAS</span>
+            </div>
+             <div class="sabor-item">
+                <img src="https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?w=200" alt="CocaCola">
+                <span>COCACOLA</span>
+            </div>
+        </div>
+
+        <h2 class="titulo">Elige Tu Presentación</h2>
+        <div class="grid-productos">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1600359756098-8bc52195bbf4?w=500" alt="Bolsa chica">
+                <div class="card-body">
+                    <h3>Bolsa 100 GR</h3>
+                    <span class="precio">$65 MXN</span>
+                    <a href="#" class="btn">Comprar</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1581798459219-318e76aecc7b?w=500" alt="Bolsa mediana">
+                <div class="card-body">
+                    <h3>Bolsa 250 GR</h3>
+                    <span class="precio">$75 MXN</span>
+                    <a href="#" class="btn">Comprar</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1532635211-8ec15f2ce05c?w=500" alt="Contenedor">
+                <div class="card-body">
+                    <h3>Contenedor 500 GR</h3>
+                    <span class="precio">$150 MXN</span>
+                    <a href="#" class="btn">Comprar</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1499195333224-3ce974eecb47?w=500" alt="Mix">
+                <div class="card-body">
+                    <h3>MIX Sabores</h3>
+                    <span class="precio">$180 MXN</span>
+                    <a href="#" class="btn">Comprar</a>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="titulo">Los Más Vendidos</h2>
+        <div class="grid-productos">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?w=600" alt="Panditas">
+                <div class="card-body">
+                    <h3>Panditas Explosivas 🐼</h3>
+                    <p>Clásicos y deliciosos con chilito.</p>
+                    <span class="precio">Desde $65 MXN</span>
+                    <a href="#" class="btn">Ver</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1599409737179-b2be73776d2f?w=600" alt="Sandia">
+                <div class="card-body">
+                    <h3>Aros de Sandía 🍉</h3>
+                    <p>Sabor refrescante y picoso.</p>
+                    <span class="precio">Desde $65 MXN</span>
+                    <a href="#" class="btn">Ver</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1621996659490-327595d07232?w=600" alt="Manguitos">
+                <div class="card-body">
+                    <h3>Manguitos Tropicales 🥭</h3>
+                    <p>El rey de las gomitas enchiladas.</p>
+                    <span class="precio">Desde $65 MXN</span>
+                    <a href="#" class="btn">Ver</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Gomitas Enchiladas &copy; 2025</p>
+    </footer>
+
+</body>
+</html>
